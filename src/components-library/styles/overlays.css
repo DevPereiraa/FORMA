@@ -1,0 +1,34 @@
+.f-overlay-layer { position: fixed; inset: 0; z-index: 100; }
+.f-overlay-layer[data-contained] { position: absolute; z-index: 50; overflow: hidden; border-radius: inherit; }
+.f-modal-root, .f-drawer-root { position: absolute; inset: 0; }
+.f-modal-root { display: grid; place-items: center; padding: 24px; }
+.f-scrim { position: absolute; inset: 0; background: var(--color-surface-overlay); animation: f-fade var(--motion-duration-normal); }
+:is(.f-modal, .f-dialog, .f-drawer) { position: relative; outline: none; }
+.f-modal { display: flex; flex-direction: column; width: 100%; max-width: var(--modal-width); max-height: 100%; overflow: hidden; border: 1px solid var(--modal-border); border-radius: var(--modal-radius); background: var(--modal-bg); box-shadow: var(--modal-shadow); animation: f-rise var(--modal-duration) var(--modal-easing); }
+:is(.f-modal, .f-drawer) > header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 20px 20px 16px 24px; }
+.f-modal h2 { color: var(--modal-title); font: var(--modal-titleFont); }
+.f-modal header p { margin-top: 4px; color: var(--modal-description); font: var(--modal-descriptionFont); }
+.f-modal-body { flex: 1; overflow: auto; padding: 4px var(--modal-padding) var(--modal-padding); }
+:is(.f-modal, .f-drawer) > footer { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; padding: 16px 24px; border-top: 1px solid var(--color-border-subtle); }
+.f-modal > footer { background: var(--modal-footerBg); }
+.f-dialog { display: flex; flex-direction: column; align-items: flex-start; width: 100%; max-width: var(--dialog-width); padding: var(--dialog-padding); border: 1px solid var(--dialog-border); border-radius: var(--dialog-radius); background: var(--dialog-bg); box-shadow: var(--dialog-shadow); animation: f-rise var(--dialog-duration) var(--dialog-easing); }
+.f-dialog-icon { display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: var(--dialog-iconRadius); background: var(--dialog-iconBg); color: var(--dialog-icon); }
+.f-dialog h2 { color: var(--dialog-title); font: var(--dialog-titleFont); }
+.f-dialog p { margin-top: 6px; color: var(--dialog-description); font: var(--dialog-descriptionFont); }
+.f-dialog-actions { display: flex; gap: var(--dialog-gap); width: 100%; margin-top: 24px; }
+.f-dialog-actions > .f-button { flex: 1; }
+.f-drawer { position: absolute; display: flex; flex-direction: column; width: 100%; max-width: var(--drawer-width); border: 0 solid var(--drawer-border); background: var(--drawer-bg); box-shadow: var(--drawer-shadow); }
+.f-drawer[data-placement=right] { inset: 0 0 0 auto; border-left-width: 1px; animation: f-from-right var(--drawer-duration) var(--drawer-easing); }
+.f-drawer[data-placement=left] { inset: 0 auto 0 0; border-right-width: 1px; animation: f-from-left var(--drawer-duration) var(--drawer-easing); }
+.f-drawer[data-placement=bottom] { inset: auto 0 0; max-width: none; max-height: 85%; border-radius: var(--radius-xlarge) var(--radius-xlarge) 0 0; animation: f-from-bottom var(--drawer-duration) var(--drawer-easing); }
+.f-drawer h2 { color: var(--drawer-title); font: var(--drawer-titleFont); }
+.f-drawer header p { margin-top: 4px; color: var(--drawer-description); font: var(--drawer-descriptionFont); }
+.f-drawer-body { flex: 1; overflow: auto; padding: 4px var(--drawer-padding) var(--drawer-padding); }
+.f-popover { position: absolute; z-index: 20; display: flex; flex-direction: column; gap: 4px; width: 264px; padding: var(--popover-padding); border: 1px solid var(--popover-border); border-radius: var(--popover-radius); background: var(--popover-bg); box-shadow: var(--popover-shadow); color: var(--popover-description); font: var(--popover-descriptionFont); animation: f-pop var(--popover-duration) var(--motion-easing-enter); }
+.f-popover > strong { color: var(--popover-title); font: var(--popover-titleFont); }
+.f-popover[data-placement=bottom] { top: calc(100% + var(--popover-offset)); left: 0; }
+.f-popover[data-placement=top] { bottom: calc(100% + var(--popover-offset)); left: 0; }
+.f-popover[data-placement=right] { left: calc(100% + var(--popover-offset)); top: 0; }
+.f-context { position: relative; display: grid; place-items: center; min-height: 180px; width: 100%; padding: 16px; border: 1px dashed var(--context-menu-region); border-radius: var(--context-menu-regionRadius); color: var(--context-menu-regionFg); font: var(--typography-body-small); text-align: center; }
+.f-context-menu { position: absolute; z-index: 20; }
+.f-context-menu > .f-menu { position: static; width: 224px; }

@@ -1,0 +1,63 @@
+export const ui = {
+  appTagline: 'Design System Explorer',
+  common: {
+    copy: 'Copy', copied: 'Copied', close: 'Close', clear: 'Clear', reset: 'Reset', all: 'All', none: 'None', yes: 'Yes', no: 'No', version: 'Version', status: 'Status', updated: 'Updated',
+    category: 'Category', name: 'Name', value: 'Value', type: 'Type', default: 'Default', description: 'Description', required: 'Required', related: 'Related components', previous: 'Previous', next: 'Next', open: 'Open',
+    viewAll: 'View all', usedIn: 'Used in', results: '{n} results', oneResult: '1 result', copiedValue: 'Copied {v}', copyValue: 'Copy {v}', onThisPage: 'On this page',
+  },
+  header: {
+    search: 'Search', toLight: 'Switch to light mode', toDark: 'Switch to dark mode', language: 'Language', toggleNav: 'Toggle navigation', toggleInspector: 'Toggle inspector', view: 'View', canvas: 'Canvas', docs: 'Docs', shortcuts: 'Keyboard shortcuts',
+    breadcrumb: 'Location',
+  },
+  mobile: { browse: 'Browse', stage: 'Canvas', inspect: 'Inspect', panels: 'Panels' },
+  nav: { label: 'Main navigation', filter: 'Filter navigation', noMatch: 'Nothing matches “{q}”.', expandAll: 'Expand all groups', collapseAll: 'Collapse all groups', isNew: 'New', isUpdated: 'Updated' },
+  search: {
+    title: 'Search FORMA', placeholder: 'Search components, tokens, icons, pages…', empty: 'Nothing found for “{q}”. Try a component name or a token such as color.primary.', hint: 'to navigate', select: 'to open', close: 'to close',
+    groups: { component: 'Components', token: 'Tokens', icon: 'Icons', page: 'Pages', pattern: 'Patterns' },
+  },
+  shortcuts: {
+    title: 'Keyboard shortcuts', search: 'Open search', inspect: 'Inspect tool', hand: 'Hand tool', interact: 'Interact tool', zoomIn: 'Zoom in', zoomOut: 'Zoom out', fit: 'Fit to screen', actual: 'Zoom to 100%', boards: 'Previous or next artboard',
+    nav: 'Toggle navigation', inspector: 'Toggle inspector', view: 'Switch between canvas and docs', theme: 'Switch theme', parent: 'Select parent component', deselect: 'Clear selection', pan: 'Pan the canvas', zoomWheel: 'Zoom at the pointer', help: 'Show this list',
+    drag: 'Drag', scroll: 'scroll', spaceDrag: 'Space + drag',
+  },
+  canvas: {
+    label: 'Canvas', tools: 'Canvas tools', inspect: 'Inspect', hand: 'Hand', interact: 'Interact', zoomIn: 'Zoom in', zoomOut: 'Zoom out', fit: 'Fit to screen', center: 'Center artboard', zoom: 'Zoom level', boards: 'Artboards', previousBoard: 'Previous artboard',
+    nextBoard: 'Next artboard', viewport: 'Viewport', inspectHint: 'Click any element to inspect it. Drag to pan.', interactHint: 'The prototype is live. Alt + click to inspect.', handHint: 'Drag to move around the canvas.', readOnly: 'Read-only',
+    viewports: { desktop: 'Desktop', laptop: 'Laptop', tablet: 'Tablet', mobile: 'Mobile', compact: 'Compact phone', standard: 'Standard phone', android: 'Android phone', large: 'Large phone' },
+  },
+  inspector: {
+    title: 'Inspector', tabs: { properties: 'Properties', tokens: 'Tokens', specs: 'Specs', code: 'Code', usage: 'Usage' },
+    nothing: 'Nothing selected', nothingHint: 'Select an element on the canvas to see its properties, tokens and code.', section: 'Section', onArtboards: 'Components on the artboards', onArtboardsHint: 'Counted from what is rendered. Select one to find it.',
+    path: 'Hierarchy', openInLibrary: 'Open in library', component: 'Component', variant: 'Variant', size: 'Size', state: 'State', stateDefault: 'Default', props: 'Props', dimensions: 'Dimensions', spacing: 'Spacing', typography: 'Typography', colors: 'Colors', borders: 'Borders', radii: 'Radius', shadows: 'Shadows',
+    width: 'Width', height: 'Height', padding: 'Padding', paddingX: 'Horizontal padding', margin: 'Margin', gap: 'Gap', radius: 'Border radius', border: 'Border', borderWidth: 'Border width', shadow: 'Shadow', background: 'Background', text: 'Text color', borderColor: 'Border color', fontFamily: 'Font family', fontSize: 'Font size', fontWeight: 'Font weight', lineHeight: 'Line height', letterSpacing: 'Letter spacing',
+    boxModel: 'Box model', measured: 'Measured from the rendered element.', tokenGroups: { color: 'Color', typography: 'Typography', spacing: 'Spacing', radius: 'Radius', border: 'Border', size: 'Size', shadow: 'Elevation', motion: 'Motion', breakpoint: 'Breakpoints' },
+    interactionStates: 'Interaction states', reference: 'References', referencedBy: 'Referenced by', usedByComponents: 'Used by components', notUsed: 'No component uses this token directly.', theme: 'Theme', light: 'Light', dark: 'Dark',
+    codeUsage: 'Usage', codeSource: 'Source', codeCss: 'CSS', codeHint: { usage: 'Matches the selected element, defaults omitted.', source: 'The component file used by the library and by every product.', css: 'Component variables resolved from its recipe.' },
+    when: 'When to use', avoid: 'When to avoid', best: 'Best practices', accessibility: 'Accessibility', keyboard: 'Keyboard', contrast: 'Contrast', contrastOnWhite: 'On white', contrastOnBlack: 'On near-black', largeText: 'Large text', fail: 'Fail', recommended: 'Recommended use', format: 'Format', strokeWidth: 'Stroke width', sizes: 'Sizes', keywords: 'Keywords',
+    tier: 'Tier', primitive: 'Primitive', semantic: 'Semantic', instances: '{n} instances', noPropTokens: 'This element has no tokens of its own.',
+  },
+  component: {
+    preview: 'Preview', variants: 'Variants', sizes: 'Sizes', states: 'States', properties: 'Properties', specifications: 'Specifications', tokens: 'Design tokens', guidelines: 'Usage guidelines', accessibility: 'Accessibility', code: 'Code', controls: 'Preview controls', resetControls: 'Reset preview',
+    controlsHint: 'Changes are temporary and never alter the component.', api: 'Component API', axis: { variant: 'Variants', size: 'Sizes', state: 'States', placement: 'Placement', orientation: 'Orientation', density: 'Density', padding: 'Padding', tone: 'Tones', status: 'Status', trend: 'Trends', separator: 'Separators', labelPosition: 'Label position' } as Record<string, string>,
+    specsHint: 'Values for the current preview, measured in the browser.', customProp: 'Set in code', indexTitle: 'Components', indexIntro: 'Each component is a real React implementation. The same files render this library, the patterns, the templates and the three products.', filterLabel: 'Filter components', noMatch: 'No component matches your search.', count: '{n} components',
+  },
+  status: { stable: 'Stable', new: 'New', updated: 'Updated', beta: 'Beta' },
+  categories: { actions: 'Actions', forms: 'Form elements', feedback: 'Feedback', data: 'Data display', navigation: 'Navigation', overlays: 'Overlays' },
+  overview: {
+    lead: 'One system, from raw token to shipped product.', description: 'FORMA documents a complete design system and lets you take it apart. Open a product, select any element and trace it back to the component, the recipe and the tokens it is made of.',
+    explore: 'Explore components', openApp: 'Open a product', stats: { components: 'Components', tokens: 'Tokens', icons: 'Icons', patterns: 'Patterns' }, lastUpdate: 'Last updated {d}',
+    quick: 'Start here', quickItems: { foundations: 'Color, type, space and motion, all stored as tokens.', components: 'Variants, states, specs and code for every component.', icons: 'A curated Lucide set, organized by purpose.', patterns: 'Proven answers to recurring interaction problems.', templates: 'Page structures ready to receive content.', applications: 'Three products built only with this library.' },
+    architecture: 'How the system is layered', architectureText: 'Each layer only uses the one before it. A change to a token reaches every product without touching a product file.',
+    layers: { foundations: ['Foundations', 'Decisions about color, type and space'], tokens: ['Tokens', 'Those decisions, named and themed'], components: ['Components', 'Recipes that map slots to tokens'], patterns: ['Patterns', 'Components arranged to solve a task'], templates: ['Templates', 'Patterns placed in page structures'], products: ['Products', 'Templates filled with real work'] } as Record<string, [string, string]>,
+    recent: 'Recently updated', mostUsed: 'Most used', mostUsedHint: 'Counted in the source of patterns, templates and products.', uses: '{n} uses', products: 'Applied in products', latest: 'Latest changes', introduction: 'New to the system?', introText: 'The introduction explains how tokens, recipes and components relate, and how to read a component page.', readIntro: 'Read the introduction', seeChangelog: 'See the changelog',
+  },
+  icons: {
+    title: 'Icons', intro: 'Lucide icons selected for product interfaces. Drawn on a 24-pixel grid with a consistent stroke, and always used with a text label or an accessible name.', search: 'Search icons', searchPlaceholder: 'Search by name or meaning', size: 'Size', stroke: 'Stroke width', copyName: 'Copy name', copyCode: 'Copy code', empty: 'No icon matches “{q}”. Try a synonym, or clear the category filter.', count: '{n} icons',
+    usage: 'Icons support a label; they rarely replace one. When an icon stands alone, give the control an accessible name.', categoryLabel: 'Icon category',
+    categories: { interface: 'Interface', navigation: 'Navigation', actions: 'Actions', communication: 'Communication', files: 'Files', media: 'Media', commerce: 'Commerce', users: 'Users', development: 'Development', analytics: 'Analytics' },
+  },
+  patterns: { title: 'Patterns', intro: 'Arrangements of components that solve one recurring task. Each one states how it behaves, not only how it looks.', used: 'Components used', behavior: 'Behavior', when: 'When to use', accessibility: 'Accessibility', openCanvas: 'Open on canvas' },
+  templates: { title: 'Templates', intro: 'Page structures built from patterns and components. Open one on the canvas, change the viewport and inspect any part of it.', open: 'Open template', used: 'Components used', structure: 'About this template' },
+  applications: { title: 'Applications', intro: 'Three fictional products assembled only from library components.', used: 'Components used on each screen', prototype: 'Prototype', flow: 'What to try', about: 'About this product' },
+  notFound: { title: 'This page does not exist', text: 'The link may be outdated. Search for a component or go back to the overview.', action: 'Go to overview' },
+};

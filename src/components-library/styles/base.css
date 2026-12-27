@@ -1,0 +1,29 @@
+/* Library styles read component variables (--button-bg) that recipes map to tokens. No raw values for color or type. */
+[data-forma], [data-forma] * { box-sizing: border-box; }
+[data-forma] button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer; letter-spacing: inherit; }
+[data-forma] :is(button, a, input, textarea, [tabindex]):focus-visible { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+[data-forma] button:disabled { cursor: not-allowed; }
+[data-forma] :is(ul, ol) { list-style: none; margin: 0; padding: 0; }
+[data-forma] :is(h2, h3, p, figure) { margin: 0; }
+[data-forma] svg { flex: none; }
+.f-sr { position: absolute !important; width: 1px !important; height: 1px !important; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; padding: 0; margin: -1px; }
+
+.f-text { margin: 0; color: var(--text-fg); font: var(--text-font); letter-spacing: var(--text-font-tracking); text-wrap: pretty; }
+.f-text[data-truncate] { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.f-text[data-tabular] { font-variant-numeric: tabular-nums; }
+.f-text[data-overline] { text-transform: uppercase; }
+
+@keyframes f-spin { to { transform: rotate(1turn); } }
+@keyframes f-pulse { 50% { background: var(--skeleton-highlight); } }
+@keyframes f-slide { from { transform: translateX(-100%); } to { transform: translateX(350%); } }
+@keyframes f-pop { from { opacity: 0; transform: translateY(-4px) scale(0.98); } }
+@keyframes f-rise { from { opacity: 0; transform: translateY(12px) scale(0.98); } }
+@keyframes f-fade { from { opacity: 0; } }
+@keyframes f-from-right { from { transform: translateX(100%); } }
+@keyframes f-from-left { from { transform: translateX(-100%); } }
+@keyframes f-from-bottom { from { transform: translateY(100%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-forma], [data-forma] * { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; }
+}
+:is(ul, ol, figure, fieldset)[data-forma] { margin: 0; padding: 0; list-style: none; }

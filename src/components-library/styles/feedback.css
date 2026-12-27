@@ -1,0 +1,48 @@
+.f-alert { display: flex; align-items: flex-start; gap: var(--alert-gap); width: 100%; padding: var(--alert-padding); border-radius: var(--alert-radius); border: var(--alert-borderWidth) solid var(--alert-border); background: var(--alert-bg); }
+.f-alert-icon { color: var(--alert-fg); }
+.f-alert-body { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.f-alert-title { color: var(--alert-title); font: var(--alert-titleFont); }
+.f-alert-description { color: var(--alert-description); font: var(--alert-descriptionFont); }
+.f-alert-action { margin-top: 8px; }
+
+.f-toast { display: flex; align-items: center; gap: var(--toast-gap); width: 100%; max-width: 420px; padding: var(--toast-padding); border-radius: var(--toast-radius); background: var(--toast-bg); color: var(--toast-fg); box-shadow: var(--toast-shadow); animation: f-rise var(--motion-duration-normal) var(--motion-easing-enter); }
+.f-toast-icon { color: var(--toast-accent); }
+.f-toast-body { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.f-toast-title { font: var(--toast-titleFont); }
+.f-toast-description { font: var(--toast-descriptionFont); opacity: 0.74; }
+[data-forma] .f-toast-action { padding: 4px 8px; border-radius: var(--radius-small); color: var(--toast-action); font: var(--typography-button-small); text-decoration: underline; text-underline-offset: 3px; }
+[data-forma] .f-toast-close { display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--radius-small); opacity: 0.7; }
+[data-forma] .f-toast-close:hover { opacity: 1; }
+.f-toast-region { position: absolute; z-index: 40; right: 24px; bottom: 24px; left: 24px; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; }
+.f-toast-region > * { pointer-events: auto; }
+
+.f-badge { display: inline-flex; align-items: center; gap: var(--badge-gap); height: var(--badge-height); padding: 0 var(--badge-paddingX); border-radius: var(--badge-radius); border: var(--badge-borderWidth) solid var(--badge-border); background: var(--badge-bg); color: var(--badge-fg); font: var(--badge-font); white-space: nowrap; }
+.f-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--badge-accent); }
+
+.f-tooltip-anchor { position: relative; display: inline-flex; }
+.f-tooltip { position: absolute; z-index: 30; width: max-content; max-width: 240px; padding: var(--tooltip-paddingY) var(--tooltip-paddingX); border-radius: var(--tooltip-radius); background: var(--tooltip-bg); color: var(--tooltip-fg); font: var(--tooltip-font); box-shadow: var(--tooltip-shadow); animation: f-fade var(--tooltip-duration); }
+.f-tooltip::after { content: ''; position: absolute; width: 8px; height: 8px; background: inherit; transform: rotate(45deg); border-radius: 1px; }
+.f-tooltip[data-placement=top] { bottom: calc(100% + var(--tooltip-offset)); left: 50%; translate: -50% 0; } .f-tooltip[data-placement=top]::after { bottom: -3px; left: calc(50% - 4px); }
+.f-tooltip[data-placement=bottom] { top: calc(100% + var(--tooltip-offset)); left: 50%; translate: -50% 0; } .f-tooltip[data-placement=bottom]::after { top: -3px; left: calc(50% - 4px); }
+.f-tooltip[data-placement=right] { left: calc(100% + var(--tooltip-offset)); top: 50%; translate: 0 -50%; } .f-tooltip[data-placement=right]::after { left: -3px; top: calc(50% - 4px); }
+.f-tooltip[data-placement=left] { right: calc(100% + var(--tooltip-offset)); top: 50%; translate: 0 -50%; } .f-tooltip[data-placement=left]::after { right: -3px; top: calc(50% - 4px); }
+
+.f-progress { display: flex; flex-direction: column; gap: var(--progress-bar-gap); width: 100%; }
+.f-progress-head { display: flex; justify-content: space-between; gap: 12px; }
+.f-progress-label { color: var(--progress-bar-label); font: var(--progress-bar-labelFont); }
+.f-progress-value { color: var(--progress-bar-value); font: var(--progress-bar-valueFont); font-variant-numeric: tabular-nums; }
+.f-progress-track { height: var(--progress-bar-height); overflow: hidden; border-radius: var(--progress-bar-radius); background: var(--progress-bar-track); }
+.f-progress-track > span { display: block; height: 100%; border-radius: inherit; background: var(--progress-bar-fill); transition: width var(--progress-bar-duration) var(--motion-easing-standard); }
+.f-progress-track > span[data-indeterminate] { width: 30%; animation: f-slide 1.4s infinite var(--motion-easing-standard); }
+
+.f-skeleton { display: flex; flex-direction: column; gap: 8px; max-width: 100%; }
+.f-skeleton > span { display: block; border-radius: var(--skeleton-radius); background: var(--skeleton-bg); }
+.f-skeleton[data-animated] > span { animation: f-pulse 1.6s infinite ease-in-out; }
+
+.f-spinner { display: inline-block; flex: none; width: var(--spinner-size); height: var(--spinner-size); border-radius: 50%; border: 2px solid var(--spinner-track); border-top-color: var(--spinner-fg); animation: f-spin calc(var(--spinner-duration) * 1.4) linear infinite; }
+.f-spinner[data-variant=inherit] { border-color: color-mix(in srgb, currentColor 30%, transparent); border-top-color: currentColor; pointer-events: none; }
+
+.f-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--empty-state-gap); width: 100%; padding: var(--empty-state-padding); text-align: center; }
+.f-empty-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--empty-state-iconRadius); border: 1px solid var(--empty-state-iconBorder); background: var(--empty-state-iconBg); color: var(--empty-state-icon); }
+.f-empty-text { display: flex; flex-direction: column; gap: 4px; max-width: 360px; color: var(--empty-state-description); font: var(--empty-state-descriptionFont); }
+.f-empty-text strong { color: var(--empty-state-title); font: var(--empty-state-titleFont); }
